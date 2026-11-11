@@ -6,6 +6,8 @@
 
 A P2P inference network where constrained hardware nodes pool compute via bittorrent-style model shard distribution, incentivized by RTC tokens. Custom CUDA kernels target Ada89's tensor cores for 50t/s generation with multi-token prediction speculative decoding.
 
+> **~WuBu~ AGI** — one system, many repositories. This is the **P2P distributed-inference network**. The Body is [WuBuOS](https://github.com/waefrebeorn/WuBuOS), the Brain wubuwizard, the Compiler WuBuNOS.
+
 ## Architecture
 
 ```
