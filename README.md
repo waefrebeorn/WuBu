@@ -1,8 +1,23 @@
 # ~ WuBu ~
 
-**One AGI, built from scratch in C11 — an operating system for its body, an inference engine for its brain, a compiler, and the apps around them.**
+**An AGI built from scratch in C11 — an operating system for its body, an inference engine for its brain, a compiler of its own, and the apps around them.**
 
-This repo is the front door. Every other ~WuBu~ repository hangs off this page.
+This repository is the landing page for the whole space: the card, the index, and the front door. Everything else hangs off this page.
+
+---
+
+## At a glance
+
+```
+~ WuBu ~
+  Body      WuBuOS        the operating system
+  Brain     wubuwizard    inference + training engine
+  Compiler  WuBuNOS       HolyC JIT, MIR, many ISA backends
+  Rule      C11, from scratch, zero third-party
+  Family    40+ own repositories, indexed in WuBuFederation/REPOS.md
+```
+
+Nothing here is a fork with a fresh coat of paint. Own work is written ground-up — "slermed" — and forks are labelled as forks.
 
 ---
 
@@ -10,7 +25,7 @@ This repo is the front door. Every other ~WuBu~ repository hangs off this page.
 
 | | Repo | What it is |
 |---|---|---|
-| **BODY** | [**WuBuOS**](https://github.com/waefrebeorn/WuBuOS) | A hybrid TempleOS/ZealOS C-port with a Win98/XP-era GUI, its own compositor, a Win32-lite WM, an NT bridge and `.WET` applets. A bootable OS, not a Linux skin. |
+| **BODY** | [**WuBuOS**](https://github.com/waefrebeorn/WuBuOS) | A hybrid TempleOS/ZealOS C-port with a Win98/XP-era GUI, its own Wayland compositor, a Win32-lite WM, an NT bridge and `.WET` applets. A bootable OS, not a Linux skin. |
 | **BRAIN** | [**wubuwizard**](https://github.com/waefrebeorn/wubuwizard) | The inference and training engine: fractal/amoeba model body, KV-as-filesystem, quantised C11 kernels, from-scratch training. |
 | **COMPILER** | [**WuBuNOS**](https://github.com/waefrebeorn/WuBuNOS) | The WuBuOS compiler: HolyC JIT, MIR with optimisers, many ISA backends, integer and float cell models. |
 
@@ -34,7 +49,7 @@ Everything else is a limb — an app, a codec, a tool, an organ of the federatio
 
 | Repo | What it is |
 |---|---|
-| [WuBu](https://github.com/waefrebeorn/WuBu) | **This repo** — P2P distributed inference: shard seeding, RTC incentives, MTP speculative decode |
+| [WuBu](https://github.com/waefrebeorn/WuBu) | **This repo** — the landing page, and the P2P distributed-inference design |
 | [WuBuMM](https://github.com/waefrebeorn/WuBuMM) | Media engine: omni-modal models via C11 + Vulkan |
 | [WuBuMath](https://github.com/waefrebeorn/WuBuMath) | C11 math and the WUBQ codec |
 | [wubusearch](https://github.com/waefrebeorn/wubusearch) | Universal embedding search engine |
@@ -97,13 +112,9 @@ Everything else is a limb — an app, a codec, a tool, an organ of the federatio
 2. **[WuBuOS `docs/ECOSYSTEM.md`](https://github.com/waefrebeorn/WuBuOS/blob/main/docs/ECOSYSTEM.md)** — how one identity holds across the family.
 3. **[WuBuOS `docs/MIND_PALACE.md`](https://github.com/waefrebeorn/WuBuOS/blob/main/docs/MIND_PALACE.md)** — how the work is organised and handed forward.
 
-## The family rule
+## What this repository carries
 
-Own work in this space is **C11, from scratch, zero third-party dependencies** — "slermed": rewritten ground-up rather than forked or patched. Forks live in the account for study and are labelled as forks; a fork is never presented as own work. Provenance: [PROVENANCE.md](https://github.com/waefrebeorn/WuBuFederation/blob/main/PROVENANCE.md).
-
-## What this repository is
-
-The P2P distributed-inference design: model shards seeded bittorrent-style, RTC token incentives for seeding and inference, and MTP speculative decoding for small-batch speed. The design documents live here:
+The P2P distributed-inference design: model shards seeded bittorrent-style, RTC token incentives for seeding and inference, MTP speculative decoding for small-batch speed. The documents:
 
 - [ARCHITECTURE.md](ARCHITECTURE.md) — the network design
 - [ROADMAP.md](ROADMAP.md) — phases
@@ -114,4 +125,4 @@ The implementations it describes live in the kernel, brain, token and app repos 
 
 ## License
 
-[Waefrebeorn Umbrella License v3.0](LICENSE) — custom source-available, not OSI-approved. See [LICENSE.waefrebeorn](LICENSE.waefrebeorn) for the plain-language summary.
+[Waefrebeorn Umbrella License v3.0](LICENSE) — custom source-available, not OSI-approved. Plain-language summary: [LICENSE.waefrebeorn](LICENSE.waefrebeorn).
